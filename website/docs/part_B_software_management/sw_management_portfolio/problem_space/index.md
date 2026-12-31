@@ -25,4 +25,6 @@ As a [Compliance Manager](https://github.com/Open-Source-Compliance/Sharing-crea
 
 As a [Security Manager] I want to have a [Product Dashboard](../blueprints/ProductDashboard.md) so that I can continuously monitor the security status.
 
+As a [Compliance Manager](https://github.com/Open-Source-Compliance/Sharing-creates-value/blob/master/User-Stories/Compliance-Manager-User-Stories/ComplianceManager.md) I want to know which open source components have been modified and which source was assessed so that I can review the applicable license obligations. See [Tracking Modified Open Source Components](TrackingModifiedOpenSourceComponents.md).
+
 Please contribute
