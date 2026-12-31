@@ -95,8 +95,8 @@ The Open Source Management Representative must be consulted for the design of a 
 
 |Attachment|Description|
 |:------------------------------------------------------------------------------|:-----------------------------------------------------------------------------|
-| [A1 Integration Check](A1_integration_check/a1_integration_check.md) | HowTo perform the Integration Check for Open Source Components |
-| [A2 Development Monitoring](A2_development_monitoring/a2_development_monitoring.md) | Description of generic Open Source Management Review steps as preparation for the Distribution Check. Description of standard scheme to describe existing standard Open Source Management Review setups. |
+| [A1 Integration Check](A1_integration_check.md) | HowTo perform the Integration Check for Open Source Components |
+| [A2 Development Monitoring](A2_development_monitoring.md) | Description of generic Open Source Management Review steps as preparation for the Distribution Check. Description of standard scheme to describe existing standard Open Source Management Review setups. |
 | A2.1 Standard Open Source Management Review - Reference Tooling | Standard Open Source Management Review using the Open Source reference tooling described based on standard scheme. |
 | A2.2 Standard Open Source Management Review - Trusted Package Metadatabase | General description for Standard Open Source Management Reviews using "matching"-mechanisms and trusted package metadatabases described based on standard scheme.|
 | A2.3 Standard Open Source Management Review - Snippet Database | Description of Open Source Management Review with snippet scanner and fingerprint matching as forensic tool combined with license and copyright scanner described based on standard scheme.|
@@ -106,7 +106,7 @@ The Open Source Management Representative must be consulted for the design of a 
 | A5 FOSS Compliance Bundle | Description of the FOSS Compliance Bundle. |
 | A5.1 OSS Disclosure Document | Description of the OSS Disclosure Document and Reference to Best Practices. |
 | A5.2 OSS Source Code Bundle | Description of the OSS Source Code Bundle and Reference to Best Practices. |
-| [A6 Distribution Check and Quality Gate](A6_distribution_check_and_quality_gate/a6_distribution_check_and_quality_gate.md) | Open Source Management specific check questions that need to be part of the Quality Gate Checklist. |
-| [A7 Maintenance Monitoring](A7_maintenance_monitoring/a7_maintenance_monitoring.md) | Description of the Maintenance Monitoring Concept and Reference to Best Practices. |
+| [A6 Distribution Check and Quality Gate](A6_distribution_check_and_quality_gate.md) | Open Source Management specific check questions that need to be part of the Quality Gate Checklist. |
+| [A7 Maintenance Monitoring](A7_maintenance_monitoring.md) | Description of the Maintenance Monitoring Concept and Reference to Best Practices. |
 | A8 Open Source Metadatabase | Description of the Open Source Metadatabase concept and Reference to Best Practices. |
 | A9 Open Source Usage Policies | Set of default Open Source Usage policies for specific setups and Reference to Best Practices. |
